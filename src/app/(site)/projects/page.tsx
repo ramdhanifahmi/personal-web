@@ -20,13 +20,13 @@ export default async function ProjectsPage() {
       <Section className="space-y-8">
         <PageHeader
           eyebrow="Projects"
-          title="Selected work with problem, solution, and engineering tradeoffs."
-          description="Tap-friendly project cards with status, stack, and essential context visible on phone."
+          title="A collection of products, experiments, and software I've built."
+          description=""
         />
         <ContentGrid
           items={sortedProjects}
           emptyTitle="Projects are coming soon"
-          emptyDescription="Add project documents in Sanity Studio to publish selected work here."
+          emptyDescription=""
         >
           {(project) => (
             <ContentCard

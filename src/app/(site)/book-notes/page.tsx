@@ -19,13 +19,13 @@ export default async function BookNotesPage() {
       <Section className="space-y-8">
         <PageHeader
           eyebrow="Book Notes"
-          title="Compact notes from books, essays, and useful references."
-          description="Readable book cards with status, rating, author, and practical takeaways."
+          title="Reflections, summaries, and ideas from every book I finish."
+          description="My collection of books, notes, ratings, and recommendations"
         />
         <ContentGrid
           items={notes}
           emptyTitle="Book notes are coming soon"
-          emptyDescription="Add book note documents in Sanity Studio to publish reading highlights here."
+          emptyDescription=""
         >
           {(note) => (
             <ContentCard

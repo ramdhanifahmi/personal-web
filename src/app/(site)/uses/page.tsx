@@ -20,10 +20,10 @@ export default async function UsesPage() {
         <PageHeader
           eyebrow="Uses"
           title={usesPage?.title ?? "Tools and setup behind the work."}
-          description={usesPage?.intro ?? "Hardware, software, workflows, and everyday tools will be editable from Sanity."}
+          description={usesPage?.intro ?? "The apps, gear, and setup I rely on every day"}
         />
         {!usesPage ? (
-          <EmptyState title="Uses content is coming soon" description="Create a Uses Page document in Sanity Studio to publish tools and setup here." />
+          <EmptyState title="Uses content is coming soon" description="" />
         ) : usesPage.groups?.length ? (
           <div className="space-y-6">
             {usesPage.groups.map((group, index) => (

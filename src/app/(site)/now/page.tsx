@@ -21,10 +21,10 @@ export default async function NowPage() {
         <PageHeader
           eyebrow="Now"
           title={nowPage?.title ?? "Current focus, projects, and learning priorities."}
-          description={nowPage?.intro ?? "A lightweight page designed to be easy to update from a phone through Sanity Studio."}
+          description={nowPage?.intro ?? "A snapshot of what I'm building, learning, and improving right now."}
         />
         {!nowPage ? (
-          <EmptyState title="Current focus is coming soon" description="Create a Now Page document in Sanity Studio to publish current priorities here." />
+          <EmptyState title="Current focus is coming soon" description="" />
         ) : (
           <div className="space-y-6">
             {nowPage.updatedAt ? <p className="text-sm text-neutral-500 dark:text-neutral-400">Updated {formatDate(nowPage.updatedAt)}</p> : null}

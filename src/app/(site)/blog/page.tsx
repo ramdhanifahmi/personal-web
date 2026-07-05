@@ -19,13 +19,13 @@ export default async function BlogPage() {
       <Section className="space-y-8">
         <PageHeader
           eyebrow="Blog"
-          title="Readable engineering writing for phones first."
-          description="Notes on software engineering, debugging, product thinking, and learning."
+          title="Things I'm learning and thinking about"
+          description="Thoughts on software engineering, AI, books, productivity, and lifelong learning."
         />
         <ContentGrid
           items={posts}
           emptyTitle="No posts published yet"
-          emptyDescription="Published Sanity posts will appear here. Drafts stay hidden from the public site."
+          emptyDescription=""
         >
           {(post) => (
             <ContentCard

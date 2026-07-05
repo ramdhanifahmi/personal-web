@@ -19,17 +19,20 @@ export default async function AboutPage() {
       <Section className="space-y-8">
         <PageHeader
           eyebrow="About"
-          title={`${author?.name ?? siteConfig.author.name} builds practical software with product context.`}
-          description={author?.bio ?? "A concise overview for recruiters, engineering managers, founders, and developer peers."}
+          title={`Hi, I'm Fahmi, a Software Engineer based in Indonesia.`}
+          description={author?.bio ?? "This website is my digital home, a place where I share projects I've built, document what I'm learning, publish technical & personal writing, and book notes."}
         />
         <div className="grid gap-4 md:grid-cols-[1.4fr_0.8fr]">
           <Prose className="max-w-3xl rounded-3xl border border-neutral-200 p-5 dark:border-neutral-800">
             <p>
               {author?.bio ??
-                "Fahmi is a software engineer based in Indonesia. This site collects selected projects, engineering writing, resume highlights, book notes, and current focus areas."}
-            </p>
-            <p>
-              The site is designed for quick scanning on mobile while still giving enough context for recruiters, engineering managers, founders, and developer peers.
+                  "I enjoy building reliable software, exploring emerging technologies, and continuously learning across disciplines. My primary focus is backend engineering, but I'm equally fascinated by AI, distributed systems, cloud infrastructure, and the science behind how complex systems work." }
+              </p>
+              <p>
+                  {"Outside of work, I'm an avid reader who believes that great engineering comes from broad curiosity. I enjoy exploring topics ranging from software architecture and artificial intelligence to bioengineering, productivity, and philosophy. Many of these ideas eventually find their way into the articles I publish here."}
+              </p>
+              <p>
+                  {"Whether you're here to explore my work, read an article, or simply say hello, welcome."}
             </p>
           </Prose>
           <aside className="rounded-3xl border border-neutral-200 p-5 dark:border-neutral-800">
