@@ -25,22 +25,19 @@ export default async function ResumePage() {
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start">
           <PageHeader
             eyebrow="Resume"
-            title="Experience designed for quick mobile scanning."
+            title="Fahmi Ramdhani - Software Engineer"
             description={resume?.summary ?? "Roles, impact, skills, education, and highlights structured for recruiter review on phone."}
           />
           <aside className="rounded-3xl border border-neutral-200 p-5 dark:border-neutral-800">
             <h2 className="font-semibold text-neutral-950 dark:text-neutral-50">Recruiter shortcuts</h2>
             <div className="mt-4 grid gap-3">
-              <Button asChild>
+              <Button asChild variant="secondary">
                 <Link href={cvUrl}>Download CV</Link>
               </Button>
               <Button asChild variant="secondary">
                 <Link href="/contact">Contact Fahmi</Link>
               </Button>
             </div>
-            <p className="mt-3 text-xs leading-5 text-neutral-500 dark:text-neutral-400">
-              CV uses Sanity when uploaded, with a local PDF fallback.
-            </p>
           </aside>
         </div>
 
@@ -126,5 +123,6 @@ function ResumePanel({ title, children }: Readonly<{ title: string; children: Re
 function ChipList({ items }: Readonly<{ items: string[] }>) {
   return <div className="mt-2 flex flex-wrap gap-2">{items.map((item) => <span key={item} className="rounded-full bg-neutral-100 px-3 py-1 text-xs font-medium text-neutral-700 dark:bg-neutral-900 dark:text-neutral-300">{item}</span>)}</div>;
 }
+
 
 

@@ -12,7 +12,7 @@ export const metadata = staticPageMetadata.contact;
 
 export default function ContactPage() {
   const email = siteConfig.socials.find((item) => item.href.startsWith("mailto:"));
-  const otherLinks = siteConfig.socials.filter((item) => !item.href.startsWith("mailto:"));
+  const otherLinks = siteConfig.socials.filter((item) => item.label !== "GitHub" && !item.href.startsWith("mailto:"));
 
   return (
     <Container>
@@ -23,7 +23,7 @@ export default function ContactPage() {
           description="Best for software engineering roles, product-minded technical work, and developer conversations."
         />
         <div className="grid gap-3 sm:flex sm:flex-wrap">
-          <Button asChild>
+          <Button asChild variant="secondary">
             <Link href={email?.href ?? "mailto:hello@example.com"}>Email Fahmi</Link>
           </Button>
           <Button asChild variant="secondary">
@@ -39,4 +39,6 @@ export default function ContactPage() {
     </Container>
   );
 }
+
+
 
