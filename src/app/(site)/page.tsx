@@ -13,7 +13,20 @@ export const metadata = staticPageMetadata.home;
 
 export const revalidate = 60;
 
-const focusAreas = ["Backend systems", "Product engineering", "Developer experience"];
+const focusAreas = [
+  {
+    title: "Backend & APIs",
+    description: "Designing reliable services, integrations, and data flows that are easy to operate.",
+  },
+  {
+    title: "Full-stack product work",
+    description: "Turning product needs into usable interfaces, clear workflows, and maintainable code.",
+  },
+  {
+    title: "Systems that stay maintainable",
+    description: "Keeping implementation choices practical, documented, and ready for future change.",
+  },
+];
 
 export default async function HomePage() {
   const content = await getHomepageContent();
@@ -42,19 +55,19 @@ export default async function HomePage() {
             {author?.role ?? siteConfig.author.role} · {author?.location ?? siteConfig.author.location}
           </p>
           <h1 className="text-balance text-4xl font-semibold tracking-tight text-neutral-950 sm:text-5xl lg:text-6xl dark:text-neutral-50">
-            Building reliable software with clear product thinking.
+            Fahmi Ramdhani builds practical software for real product needs.
           </h1>
           <p className="text-pretty text-base leading-7 text-neutral-600 sm:text-lg dark:text-neutral-300">
-            {author?.bio ?? "A mobile-first home for Fahmi's projects, writing, resume, book notes, and current work."}
+            {author?.bio ?? "I work across backend systems, product engineering, and developer-focused interfaces, with an emphasis on clarity, reliability, and maintainable execution."}
           </p>
           <div className="grid gap-3 sm:flex sm:flex-wrap">
-            <Button asChild>
+            <Button asChild variant="secondary">
               <Link href="/resume">View Resume</Link>
             </Button>
             <Button asChild variant="secondary">
               <Link href="/projects">View Projects</Link>
             </Button>
-            <Button asChild variant="ghost">
+            <Button asChild variant="secondary">
               <Link href="/blog">Read Blog</Link>
             </Button>
           </div>
@@ -62,10 +75,10 @@ export default async function HomePage() {
 
         <div className="grid gap-4 sm:grid-cols-3">
           {focusAreas.map((item) => (
-            <div key={item} className="rounded-3xl border border-neutral-200 p-5 dark:border-neutral-800">
-              <h2 className="font-medium text-neutral-950 dark:text-neutral-50">{item}</h2>
+            <div key={item.title} className="rounded-3xl border border-neutral-200 p-5 dark:border-neutral-800">
+              <h2 className="font-medium text-neutral-950 dark:text-neutral-50">{item.title}</h2>
               <p className="mt-2 text-sm leading-6 text-neutral-600 dark:text-neutral-400">
-                Practical engineering notes, product-minded projects, and current learning captured in one place.
+                {item.description}
               </p>
             </div>
           ))}
@@ -76,8 +89,8 @@ export default async function HomePage() {
           <h2 id="featured-projects" className="sr-only">Featured projects</h2>
           <ContentGrid
             items={content.featuredProjects}
-            emptyTitle="Featured projects are coming soon"
-            emptyDescription="Add featured projects in Sanity Studio to show them here."
+            emptyTitle="No featured projects yet"
+            emptyDescription=""
           >
             {(project) => (
               <ContentCard
@@ -96,8 +109,8 @@ export default async function HomePage() {
           <h2 id="latest-writing" className="sr-only">Latest writing</h2>
           <ContentGrid
             items={content.latestPosts}
-            emptyTitle="Writing is coming soon"
-            emptyDescription="Published Sanity posts will appear here once content exists."
+            emptyTitle="No writing published yet"
+            emptyDescription=""
           >
             {(post) => (
               <ContentCard
@@ -115,6 +128,7 @@ export default async function HomePage() {
     </>
   );
 }
+
 
 
 
