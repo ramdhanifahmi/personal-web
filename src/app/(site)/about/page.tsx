@@ -1,4 +1,5 @@
 ﻿import { staticPageMetadata } from "@/lib/seo";
+import Image from "next/image";
 
 import { Container } from "@/components/layout/container";
 import { PageHeader } from "@/components/layout/page-header";
@@ -36,7 +37,20 @@ export default async function AboutPage() {
             </p>
           </Prose>
           <aside className="rounded-3xl border border-neutral-200 p-5 dark:border-neutral-800">
-            <h2 className="font-semibold text-neutral-950 dark:text-neutral-50">Profile</h2>
+            <div className="flex items-center gap-4">
+              <Image
+                src="/Fahmi Portrait.png"
+                alt="Portrait of Fahmi Ramdhani"
+                width={96}
+                height={96}
+                sizes="96px"
+                className="size-20 rounded-full object-cover object-[50%_34%] ring-1 ring-neutral-200 dark:ring-neutral-800"
+              />
+              <div>
+                <h2 className="font-semibold text-neutral-950 dark:text-neutral-50">Profile</h2>
+                <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400">{siteConfig.author.name}</p>
+              </div>
+            </div>
             <dl className="mt-4 space-y-4 text-sm">
               <div>
                 <dt className="text-neutral-500 dark:text-neutral-400">Role</dt>
@@ -53,5 +67,6 @@ export default async function AboutPage() {
     </Container>
   );
 }
+
 
 
