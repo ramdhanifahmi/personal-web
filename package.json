@@ -1,0 +1,41 @@
+{
+    "name": "fahmi-personal-web",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "eslint .",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@portabletext/react": "^6.2.0",
+        "@radix-ui/react-slot": "latest",
+        "@sanity/image-url": "^2.1.1",
+        "class-variance-authority": "latest",
+        "clsx": "latest",
+        "lucide-react": "latest",
+        "next": "latest",
+        "next-sanity": "^13.1.1",
+        "next-themes": "latest",
+        "react": "latest",
+        "react-dom": "latest",
+        "sanity": "^6.3.0",
+        "swr": "2.3.6",
+        "tailwind-merge": "latest"
+    },
+    "devDependencies": {
+        "@tailwindcss/postcss": "latest",
+        "@types/node": "latest",
+        "@types/react": "latest",
+        "@types/react-dom": "latest",
+        "eslint": "latest",
+        "eslint-config-next": "latest",
+        "tailwindcss": "latest",
+        "typescript": "latest"
+    },
+    "overrides": {
+        "swr": "2.3.6"
+    }
+}
