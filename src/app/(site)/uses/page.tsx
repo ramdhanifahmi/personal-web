@@ -9,6 +9,8 @@ import { getUsesPage } from "@/features/site/queries";
 
 export const metadata = staticPageMetadata.uses;
 
+export const revalidate = 60;
+
 export default async function UsesPage() {
   const usesPage = await getUsesPage();
 
@@ -50,4 +52,5 @@ export default async function UsesPage() {
     </Container>
   );
 }
+
 

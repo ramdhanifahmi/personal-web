@@ -11,6 +11,8 @@ import { formatDate } from "@/lib/content";
 
 export const metadata = staticPageMetadata.home;
 
+export const revalidate = 60;
+
 const focusAreas = ["Backend systems", "Product engineering", "Developer experience"];
 
 export default async function HomePage() {
@@ -113,6 +115,7 @@ export default async function HomePage() {
     </>
   );
 }
+
 
 
 

@@ -1,4 +1,5 @@
-﻿import type { Metadata } from "next";
+﻿export const revalidate = 60;
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -173,6 +174,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 type PageProps = {
   params: Promise<{ slug: string }>;
 };
+
 
 
 

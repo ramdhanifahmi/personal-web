@@ -6,7 +6,7 @@ export const client = createClient({
   projectId: sanityEnv.projectId || "missing-project-id",
   dataset: sanityEnv.dataset,
   apiVersion: sanityEnv.apiVersion,
-  useCdn: true,
+  useCdn: false,
 });
 
 export const previewClient = createClient({
@@ -33,3 +33,4 @@ export async function sanityFetch<QueryResponse>({
 
   return (preview ? previewClient : client).fetch<QueryResponse>(query, params);
 }
+

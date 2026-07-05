@@ -11,6 +11,8 @@ import { formatDate } from "@/lib/content";
 
 export const metadata = staticPageMetadata.resume;
 
+export const revalidate = 60;
+
 const fallbackCvUrl = "/Fahmi-Ramdhani-Resume.pdf";
 
 export default async function ResumePage() {
@@ -124,4 +126,5 @@ function ResumePanel({ title, children }: Readonly<{ title: string; children: Re
 function ChipList({ items }: Readonly<{ items: string[] }>) {
   return <div className="mt-2 flex flex-wrap gap-2">{items.map((item) => <span key={item} className="rounded-full bg-neutral-100 px-3 py-1 text-xs font-medium text-neutral-700 dark:bg-neutral-900 dark:text-neutral-300">{item}</span>)}</div>;
 }
+
 

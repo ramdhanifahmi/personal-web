@@ -9,6 +9,8 @@ import { formatDate } from "@/lib/content";
 
 export const metadata = staticPageMetadata.projects;
 
+export const revalidate = 60;
+
 export default async function ProjectsPage() {
   const projects = await getAllProjects();
   const sortedProjects = [...projects].sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)));
@@ -42,4 +44,5 @@ export default async function ProjectsPage() {
     </Container>
   );
 }
+
 

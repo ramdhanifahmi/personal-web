@@ -10,6 +10,8 @@ import { blocksToPlainText, formatDate } from "@/lib/content";
 
 export const metadata = staticPageMetadata.now;
 
+export const revalidate = 60;
+
 export default async function NowPage() {
   const nowPage = await getNowPage();
 
@@ -47,4 +49,5 @@ export default async function NowPage() {
     </Container>
   );
 }
+
 

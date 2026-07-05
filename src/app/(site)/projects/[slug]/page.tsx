@@ -1,4 +1,5 @@
-﻿import type { Metadata } from "next";
+﻿export const revalidate = 60;
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -157,6 +158,7 @@ function findProjectLink(links: { label: string; url: string }[] | undefined, ke
 }
 
 type PageProps = { params: Promise<{ slug: string }> };
+
 
 
 

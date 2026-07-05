@@ -9,6 +9,8 @@ import { getAuthor } from "@/features/site/queries";
 
 export const metadata = staticPageMetadata.about;
 
+export const revalidate = 60;
+
 export default async function AboutPage() {
   const author = await getAuthor();
 
@@ -48,4 +50,5 @@ export default async function AboutPage() {
     </Container>
   );
 }
+
 

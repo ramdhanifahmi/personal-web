@@ -9,6 +9,8 @@ import { formatDate } from "@/lib/content";
 
 export const metadata = staticPageMetadata.bookNotes;
 
+export const revalidate = 60;
+
 export default async function BookNotesPage() {
   const notes = await getAllBookNotes();
 
@@ -41,4 +43,5 @@ export default async function BookNotesPage() {
     </Container>
   );
 }
+
 
